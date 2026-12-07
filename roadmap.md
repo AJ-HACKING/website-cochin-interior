@@ -1,0 +1,1 @@
+- [x] Visual assets transfer archive (public/cochin-lovable-visual-assets.zip)

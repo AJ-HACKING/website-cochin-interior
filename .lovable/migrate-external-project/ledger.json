@@ -1,0 +1,17 @@
+{
+  "capabilities": [
+    {"capability":"application code","source":"uploaded code archive","outcome":"migrate to supported TanStack Start structure while preserving React, TypeScript, Tailwind, architecture and content decisions","status":"in_progress","next_action":"complete routes and verify"},
+    {"capability":"database records","source":"none detected","outcome":"not applicable","status":"verified","next_action":"none"},
+    {"capability":"authentication identities","source":"none detected","outcome":"not applicable","status":"verified","next_action":"none"},
+    {"capability":"authorization","source":"none detected","outcome":"not applicable","status":"verified","next_action":"none"},
+    {"capability":"uploaded logo","source":"COCHIN_INTERIOR_LOGO.png","outcome":"preserve and use as master brand mark","status":"migrated","next_action":"verify rendering"},
+    {"capability":"promotional reel","source":"COCHIN_INTERIOR_reel_01-1_1.mp4","outcome":"preserve vertical composition with poster and controls","status":"migrated","next_action":"verify playback"},
+    {"capability":"contact form delivery","source":"UI requested; email service not configured","outcome":"UI-only form with client validation","status":"pending","next_action":"connect an email service when ready"},
+    {"capability":"external providers","source":"none active","outcome":"not applicable","status":"verified","next_action":"none"},
+    {"capability":"public endpoints and webhooks","source":"none detected","outcome":"not applicable","status":"verified","next_action":"none"},
+    {"capability":"schedules","source":"none detected","outcome":"not applicable","status":"verified","next_action":"none"},
+    {"capability":"secrets","source":"commented placeholders only","outcome":"no secrets migrated","status":"verified","next_action":"none"},
+    {"capability":"cutover","source":"cochininterior.in on existing hosting plan","outcome":"Lovable preview only","status":"pending","next_action":"publish and connect domain when approved"},
+    {"capability":"verification","source":"local preview","outcome":"desktop and mobile QA","status":"in_progress","next_action":"run after implementation"}
+  ]
+}
